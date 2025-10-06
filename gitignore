@@ -1,0 +1,46 @@
+# Git Ignore File for a C++ CMake Project
+
+# 1. Build & Output Directories
+##################################
+# Ignore the entire build directory created by CMake
+build/
+
+# Ignore the output directory for your enhanced images
+enhanced_images/
+
+# Ignore common build directories from other IDEs (like CLion)
+cmake-build-*/
+
+
+# 2. Compiled Artifacts & Executables
+##################################
+# Ignore object files, libraries, and executables
+*.o
+*.a
+*.so
+*.dylib
+*.out
+FaceEnhancer # Your specific executable name
+
+
+# 3. Operating System Specific Files
+##################################
+# Ignore macOS system files that store folder metadata
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+
+# 4. IDE and Editor Configuration
+##################################
+# Visual Studio Code
+.vscode/
+
+# CLion
+.idea/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/

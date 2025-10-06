@@ -1,0 +1,3 @@
+/Users/apple/Desktop/Projects/FaceEnhancer/build/CMakeFiles/FaceEnhancer.dir
+/Users/apple/Desktop/Projects/FaceEnhancer/build/CMakeFiles/edit_cache.dir
+/Users/apple/Desktop/Projects/FaceEnhancer/build/CMakeFiles/rebuild_cache.dir
