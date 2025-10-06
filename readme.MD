@@ -12,7 +12,7 @@ Here is an example of the program's effect on a sample blurry image.
 
 | Before (Input)                                    | After (Output)                                             |
 | :------------------------------------------------: | :----------------------------------------------------------: |
-| ![Blurry Input Image](Images.zip/blurry_image_1.jpg) <br> `blurry_image_1.jpg` | ![Enhanced Output Image](enhanced_images/enhanced_blurry_image_1.jpg) <br> `enhanced_images/enhanced_blurry_image_1.jpg` |
+| ![Blurry Input Image](sampleImages/001.JPG) <br> `blurry_image_1.jpg` | ![Enhanced Output Image](sampleImages/enhanced_001.jpg) <br> `enhanced_images/enhanced_blurry_image_1.jpg` |
 
 *(**Note:** To generate these images, please follow the build and run instructions below using one of the provided sample images.)*
 
@@ -70,8 +70,8 @@ Follow these steps to compile and execute the program from your terminal.
 First, clone this repository to your local machine.
 ```bash
 # Replace with the actual URL of your repository
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/preetamra/Image_Enhancer.git ImageEnhancer
+cd ImageEnhancer
 ```
 **2. Create a Build Directory**
 It is standard practice to build the project in a separate directory to keep the source folder clean.
